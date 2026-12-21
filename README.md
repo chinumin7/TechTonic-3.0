@@ -186,7 +186,29 @@
   </tr>
 </table>
 
-
+<!-- Contributor Card -->
+<table>
+  <tr>
+    <td align="center" width="150">
+      <a href="https://github.com/chinumin7">
+        <img src="https://github.com/chinumin7.png?size=160" width="105" height="105" alt="Chinmay Patil" />
+      </a>
+      <br />
+      <a href="https://github.com/chinumin7">
+        <img src="[https://img.shields.io/badge/@chinumin7-0d1117?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/@chinumin7-0d1117?style=flat-square&logo=github&logoColor=white)" alt="GitHub" />
+      </a>
+    </td>
+    <td width="600">
+      <h3><a href="https://github.com/chinumin7">Chinmay Patil</a></h3>
+      <img src="[https://img.shields.io/badge/Contributor-238636?style=flat-square](https://img.shields.io/badge/Contributor-238636?style=flat-square)" alt="Contributor" />
+      <img src="[https://img.shields.io/badge/OpenCode-'26-1f6feb?style=flat-square](https://img.shields.io/badge/OpenCode-'26-1f6feb?style=flat-square)" alt="OpenCode" />
+      <br /><br />
+      <b>Stack:</b> <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
+      <br />
+      <b>One-liner:</b> <i>"You're going to find that many of the truths we cling to depend greatly on our own point of view."</i>
+    </td>
+  </tr>
+</table>
 
 
 
